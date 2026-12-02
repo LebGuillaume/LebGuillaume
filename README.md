@@ -90,9 +90,7 @@ Je code aussi mes propres outils pour ce secteur (MaraîchPlan), en parallèle d
 | Beng | Déployée sur Coolify (VPS) | Application de gestion pour brasserie — en production |
 | Houblon & Cendre | Figma, WordPress + WooCommerce | Site click & collect pour une micro-brasserie — maquettes lo-fi/hi-fi, dev en cours |
 | Bio'Cense | Figma, dev sur-mesure | Site vitrine pour une exploitation maraîchère bio (EARL), design + stratégie SEO |
-| La Terre Avant Tout | Figma, WordPress / dev sur-mesure | Design system, maquettes et site pour un producteur en vente directe |
 | Les Paturelles Maraîchères | WordPress FSE + WooCommerce | Site vitrine + système de commande pour une exploitation agricole |
-| Club de voile | Dolibarr, HelloAsso | Mise en place d'un ERP/CRM associatif : gestion des adhérents, intégration HelloAsso |
 | Infra auto-hébergée | VPS, Coolify, n8n, Umami | Déploiement de services auto-hébergés : automatisations, analytics RGPD-friendly |
 | Portfolio personnel | Astro, Sanity CMS | [guillaumelebegue.fr](https://guillaumelebegue.fr/) — hébergé sur OVH |
 | Portfolio Scénographe | WordPress Headless + Next.js | Site portfolio sur-mesure avec architecture découplée |
